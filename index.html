@@ -1,355 +1,318 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Autism SkillForge — профессиональный ABA-тренажёр сортировки</title>
-    <meta name="description" content="Инструмент для ABA-терапевтов и BCBA: готовые программы сортировки и matching-to-sample, 1500+ заданий по 15 категориям, фиксация прогресса детей с РАС.">
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <!-- CSS -->
-    <link rel="stylesheet" href="style.css">
-    <!-- Yandex.Metrika counter snippet can be placed here -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Autism SkillForge — игровые задания для детей с аутизмом и другими особенностями развития. Попробуйте упражнение прямо на сайте, познакомьтесь с Академией для взрослых и новогодним адвентом.">
+  <meta name="theme-color" content="#0d1127">
+  <meta property="og:title" content="Autism SkillForge — задания для детей и поддержка семей">
+  <meta property="og:description" content="Попробуйте задание из приложения, откройте Академию для взрослых или загляните в новогодний адвент.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://autismskillforge.ru/">
+  <title>Autism SkillForge — задания для детей с аутизмом и поддержка семей</title>
+  <link rel="canonical" href="https://autismskillforge.ru/">
+  <link rel="icon" href="media/logo.webp" type="image/webp">
+  <link rel="stylesheet" href="site.css">
 </head>
 <body>
-    <!-- Navbar -->
-    <header class="header">
-        <div class="container header-inner">
-            <div class="logo">
-                <a href="/" class="logo-link">
-                    <img src="images/logo.png" alt="Autism SkillForge logo" class="logo-img">
-                    <h1 class="logo-text">Профессиональный<br>АВА-тренажер</h1>
-                </a>
-            </div>
-
-            <button class="mobile-menu-btn" aria-label="Открыть меню">
-                <span></span><span></span><span></span>
-            </button>
-
-            <div class="mobile-menu-wrapper">
-                <nav class="nav">
-                    <a href="#case">ДО / ПОСЛЕ</a>
-                    <a href="#reviews">ОТЗЫВЫ</a>
-                    <a href="#smi">СМИ</a>
-                    <a href="#academy">АКАДЕМИЯ</a>
-                </nav>
-                <div class="header-actions">
-                    
-                    <a href="https://play.google.com/store/apps/details?id=com.SortDemo.com.unity.template.mobile2D&hl=ru" class="btn btn-primary btn-sm animate-btn" target="_blank" rel="noopener">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="#000000">
-                            <path d="M325.3 234.3c-11 0-20-9-20-20s9-20 20-20 20 9 20 20-9 20-20 20zm-138.6 0c-11 0-20-9-20-20s9-20 20-20 20 9 20 20-9 20-20 20zm69.3-157.1c-15.5 0-30.7 2-45.3 5.4l19.5-33.8c2.1-3.6.8-8.1-2.9-10.2-3.6-2.1-8.1-.8-10.2 2.9l-20.2 35C158.4 96.1 127 124 105.8 159.2h300.4c-21.2-35.3-52.6-63.1-91.1-82.8l-20.2-35c-2.1-3.6-6.6-4.9-10.2-2.9-3.6 2.1-4.9 6.6-2.9 10.2l19.5 33.8c-14.6-3.4-29.8-5.4-45.3-5.4zM512 364.6c0 14.6-11.9 26.5-26.5 26.5H26.5C11.9 391.1 0 379.2 0 364.6V185.3h512v179.3z"/>
-                        </svg>
-                        ANDROID
-                    </a>
-                    <a href="https://apps.apple.com/by/app/autism-skillforge/id6759347576" class="btn btn-secondary btn-sm animate-btn" target="_blank" rel="noopener">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" fill="#000000">
-                            <path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/>
-                        </svg>
-                        IPHONE
-                    </a>
-                </div>
-            </div>
-        </div>
+  <a class="skip" href="#main">К содержанию</a>
+  <div class="hero-shell">
+    <header class="header wrap">
+      <a class="brand" href="#hero">
+        <img class="brand-logo" src="media/logo.webp" width="52" height="52" alt="">
+        <img class="wordmark" src="media/wordmark.webp" width="780" height="104" alt="Autism SkillForge">
+        <span class="wordmark-stacked" aria-hidden="true"><span>Autism</span><span>SkillForge</span></span>
+      </a>
+      <nav class="header-nav" id="header-nav" aria-label="Основная навигация">
+        <a href="#skills">Приложение</a>
+        <a href="#academy">Академия</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#about">О проекте</a>
+        <a href="#media">СМИ о нас</a>
+        <a class="mobile-download" href="#download">Скачать приложение</a>
+      </nav>
+      <a class="winter-button header-winter" href="#advent"><img src="media/winter-tree.svg" width="24" height="25" alt="">Адвент</a>
+      <a class="button outline top-download" href="#download">Скачать <span aria-hidden="true">↗</span></a>
+      <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-controls="header-nav" aria-expanded="false" hidden><span></span><span></span><span></span></button>
     </header>
-
-    <main>
-        <!-- Hero Section -->
-        <section class="hero" id="hero">
-            <div class="container">
-                <div class="hero-content animate-on-scroll">
-                    <h2 class="hero-title">«...БОЛЬШЕ НЕ НУЖНО ГОТОВИТЬ<br>КАРТОЧКИ ПО НОЧАМ...»</h2>
-                    <p class="subtitle">4500 карточек по 15 темам в одном приложении<br>для поведенческих специалистов<br><span class="highlight-red">без поиска материалов каждую неделю</span></p>
-                    <div class="hero-actions">
-                        <a href="https://play.google.com/store/apps/details?id=com.SortDemo.com.unity.template.mobile2D&hl=ru" class="btn btn-primary animate-btn" target="_blank" rel="noopener">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="20" height="20" fill="#000000" style="margin-right: 12px;">
-                                <path d="M325.3 234.3c-11 0-20-9-20-20s9-20 20-20 20 9 20 20-9 20-20 20zm-138.6 0c-11 0-20-9-20-20s9-20 20-20 20 9 20 20-9 20-20 20zm69.3-157.1c-15.5 0-30.7 2-45.3 5.4l19.5-33.8c2.1-3.6.8-8.1-2.9-10.2-3.6-2.1-8.1-.8-10.2 2.9l-20.2 35C158.4 96.1 127 124 105.8 159.2h300.4c-21.2-35.3-52.6-63.1-91.1-82.8l-20.2-35c-2.1-3.6-6.6-4.9-10.2-2.9-3.6 2.1-4.9 6.6-2.9 10.2l19.5 33.8c-14.6-3.4-29.8-5.4-45.3-5.4zM512 364.6c0 14.6-11.9 26.5-26.5 26.5H26.5C11.9 391.1 0 379.2 0 364.6V185.3h512v179.3z"/>
-                            </svg>
-                            ХОЧУ НА ANDROID
-                        </a>
-                        <a href="https://apps.apple.com/by/app/autism-skillforge/id6759347576" class="btn btn-secondary animate-btn" target="_blank" rel="noopener">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" width="20" height="20" fill="#000000" style="margin-right: 12px;">
-                                <path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/>
-                            </svg>
-                            ХОЧУ НА IPHONE
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Benefits Text Cards -->
-        <section class="benefits-cards">
-            <div class="container">
-                <div class="cards-grid">
-                    <div class="benefit-card animate-on-scroll">
-                        <div class="card-number">1</div>
-                        <h3>Экономия времени</h3>
-                        <p class="highlight">5 минут на подготовку к занятию</p>
-                        <p class="muted">вместо 2 часов<br>для ABA-специалистов и родителей.</p>
-                    </div>
-
-                    <div class="benefit-card animate-on-scroll">
-                        <div class="card-number">2</div>
-                        <h3>Экономия денег</h3>
-                        <p class="highlight">Один удобный инструмент</p>
-                        <p class="muted">вместо горы бумажных карточек<br>и физических пособий</p>
-                    </div>
-                    
-                    <div class="benefit-card animate-on-scroll">
-                        <div class="card-number">3</div>
-                        <h3>Системный подход</h3>
-                        <p class="highlight">АВА методика от практика</p>
-                        <p class="muted">нет повторов, нельзя угадать,<br>плавное повышение сложности:<br>от простых цветов до абстрактных понятий</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Image Comparison Section -->
-        <section class="image-comparison-section" style="padding: 60px 0; text-align: center;">
-            <div class="container">
-                <div id="case" class="anchor-offset"></div>
-                <h2 style="color: #384285; font-size: 2.2rem; margin-bottom: 50px;">Как мы меняем мир АВА специалиста</h2>
-                
-                <div class="comparison-row">
-                    <div class="comparison-col">
-                        <img src="images/Do-posle/1.png" alt="Материалы ДО" class="comp-img">
-                    </div>
-                    <div class="comparison-col">
-                        <img src="images/Do-posle/3.png" alt="Занятия ДО" class="comp-img">
-                    </div>
-                </div>
-
-                <div class="comparison-row">
-                    <div class="comparison-col">
-                        <img src="images/Do-posle/2.png" alt="Материалы ПОСЛЕ" class="comp-img">
-                    </div>
-                    <div class="comparison-col">
-                        <img src="images/Do-posle/4.png" alt="Занятия ПОСЛЕ" class="comp-img">
-                    </div>
-                </div>
-
-                <h3 style="color: #384285; font-size: 1.6rem; margin: 40px 0 20px;">Хочешь в новый мир АВА ?</h3>
-                <div class="comp-actions" style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;">
-                    <a href="https://play.google.com/store/apps/details?id=com.SortDemo.com.unity.template.mobile2D&hl=ru" class="btn btn-primary animate-btn" target="_blank" rel="noopener" style="min-width: 250px;">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="#000000" width="20" height="20" style="margin-right: 12px;">
-                            <path d="M325.3 234.3c-11 0-20-9-20-20s9-20 20-20 20 9 20 20-9 20-20 20zm-138.6 0c-11 0-20-9-20-20s9-20 20-20 20 9 20 20-9 20-20 20zm69.3-157.1c-15.5 0-30.7 2-45.3 5.4l19.5-33.8c2.1-3.6.8-8.1-2.9-10.2-3.6-2.1-8.1-.8-10.2 2.9l-20.2 35C158.4 96.1 127 124 105.8 159.2h300.4c-21.2-35.3-52.6-63.1-91.1-82.8l-20.2-35c-2.1-3.6-6.6-4.9-10.2-2.9-3.6 2.1-4.9 6.6-2.9 10.2l19.5 33.8c-14.6-3.4-29.8-5.4-45.3-5.4zM512 364.6c0 14.6-11.9 26.5-26.5 26.5H26.5C11.9 391.1 0 379.2 0 364.6V185.3h512v179.3z"/>
-                        </svg>
-                        ХОЧУ НА ANDROID
-                    </a>
-                    <a href="https://apps.apple.com/by/app/autism-skillforge/id6759347576" class="btn btn-secondary animate-btn" target="_blank" rel="noopener">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" width="20" height="20" fill="#000000" style="margin-right: 12px;">
-                            <path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/>
-                        </svg>
-                        ХОЧУ НА IPHONE
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <!-- Video Section -->
-        <section class="video-section" id="video" style="padding: 60px 0; background: #fff;">
-            <div class="container">
-                <h2 style="color: #384285; font-size: 2.2rem; text-align: center; margin-bottom: 50px;">Когда домашние задания как поощрение!</h2>
-                <div style="margin: 0 auto; max-width: 900px; position: relative; padding-bottom: 56.25%; height: 0; border-radius: 20px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <iframe width="960" height="540" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" src="https://www.youtube.com/embed/xWMKaMq1F9E" title="Autism SkillForge" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                </div>
-            </div>
-        </section>
-
-        <!-- Academy Section -->
-        <section class="academy-section" id="academy" style="padding: 80px 0; background: #f4f4f4;">
-            <div class="container">
-                <div class="academy-inner animate-on-scroll" style="max-width: 900px; margin: 0 auto; text-align: center;">
-                    <h2 style="color: #384285; font-size: 2.2rem; margin-bottom: 24px;">
-                        Академия AutismSkillForge
-                    </h2>
-                    <p style="font-size: 1.2rem; line-height: 1.6; margin-bottom: 16px;">
-                        Структурированные уроки по основам АВА и эффективному использованию наших тренажёров
-                        в реальной практике.
-                    </p>
-                    <p style="font-size: 1.1rem; line-height: 1.6; margin-bottom: 32px; color: #555;">
-                        Проходите экраны с чек-листами, видео, тестами и протоколами в одном потоке — чтобы быстрее
-                        внедрять навыки и получать прогнозируемый результат для детей с РАС.
-                    </p>
-                    <a href="https://autism-skill-forge-academy.vercel.app/" target="_blank" rel="noopener" class="btn btn-primary animate-btn" style="min-width: 260px;">
-                        ПЕРЕЙТИ В АКАДЕМИЮ
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <!-- Reviews & Media -->
-        <section class="reviews-section" style="padding: 80px 0; background-color: #f4f4f4;">
-            <div class="container">
-                <!-- Reviews Section Anchor -->
-                <div id="reviews" class="anchor-offset"></div>
-                
-                <h2 style="text-align: center; color: #384285; font-size: 2.2rem; margin-bottom: 60px;">Нам доверяют уже<br>700+ специалистов и родителей из 20 стран</h2>
-                
-                <!-- Text Reviews + Videos paired -->
-                <div class="reviews-grid">
-                    <div class="review-item animate-on-scroll">
-                        <div class="speech-bubble">
-                            <p>Очень активно использую в своей практике игру Autism SkillForge. До этой игры приходилось очень много готовить материала, хранить, брать, сортировать. Очень длительная подготовка и сейчас она остается, но уже уменьшилась<br><br>Autism SkillForge внес больше разнообразия в мою практику, главное, что это нравится детям и не только детям, но и их родителям: все спрашивают, что за программа, как дома пользоваться, где скачать. Детям это прямо как поощрение. У нас занятия с этой игрой - это как поощрение на уроке. Очень всем рекомендую эту игру - и родителям и, главное, специалистам.</p>
-                        </div>
-                        <div class="review-author-block">
-                            <img src="images/ElenaLadutko.jpg" alt="Елена Ладутько" class="author-avatar">
-                            <div class="author-details">
-                                <h4>Елена Ладутько</h4>
-                                <p>педагог-психолог и сертифицированный поведенческий АВА-специалист. Работает с детьми с особенностями развития в Минске, в центре Вероники Помаз.</p>
-                            </div>
-                        </div>
-                        <!-- Paired video -->
-                        <div style="margin-top: 20px; position: relative; padding-bottom: 56.25%; height: 0; border-radius: 15px; overflow: hidden; box-shadow: 0 5px 20px rgba(0,0,0,0.1);">
-                            <iframe width="560" height="315" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" src="https://www.youtube.com/embed/AfsvxPVkpPQ" title="Отзыв Елена Ладутько" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                        </div>
-                    </div>
-
-                    <div class="review-item animate-on-scroll">
-                        <div class="speech-bubble">
-                            <p>Дети с аутизмом очень нуждаются в большом количестве упражнений, в большом количестве материалов на визуальное восприятие. И на все это находить разнообразные карточки - а очень важно, чтобы они были разнообразные - структурированные карточки с правильным набором характеристик, очень сложно и очень трудоемко.<br><br>И, соответственно, когда приложение берет на себя эту функцию. Намного проще работать, намного легче родителям детей с особенностями развития и нужные навыки формируются намного быстрее.</p>
-                        </div>
-                        <div class="review-author-block">
-                            <img src="images/ValentinaAntonovich.jpg" alt="Валентина Антонович" class="author-avatar">
-                            <div class="author-details">
-                                <h4>Валентина Антонович</h4>
-                                <p>Сертифицированный поведенческий аналитик, работает с детьми с особенностями развития в Гродно, Беларусь более 10 лет.</p>
-                            </div>
-                        </div>
-                        <!-- Paired video -->
-                        <div style="margin-top: 20px; position: relative; padding-bottom: 56.25%; height: 0; border-radius: 15px; overflow: hidden; box-shadow: 0 5px 20px rgba(0,0,0,0.1);">
-                            <iframe width="560" height="315" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" src="https://www.youtube.com/embed/6I3afbh6Oho" title="Отзыв Валентина Антонович" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- SMI Section Anchor -->
-                <div id="smi" class="anchor-offset"></div>
-                
-                <h2 style="text-align: center; color: #384285; font-size: 2.2rem; margin: 80px 0 50px;">СМИ о проекте Autism SkillForge</h2>
-                <div class="smi-cards">
-                    <div class="smi-card animate-on-scroll">
-                        <h3 style="color: #ed1c24; font-size: 1.2rem; font-weight: 700;">AlfaBank</h3>
-                        <img src="images/СМИ/alfa.jpg" alt="АльфаБанк о стартапе" class="smi-announcement popup-trigger" data-target="smi-popup-alfa">
-                        <a href="https://www.alfabank.by/about/articles/bud-smelee/v-inkubatore-innovatsiy-razrabatyvayut-interaktivnyy-samouchitel-dlya-detey-s-autizmom/" target="_blank" class="smi-link-text">Читать в источнике</a>
-                    </div>
-                    <div class="smi-card animate-on-scroll">
-                        <h3 style="color: #384285; font-size: 1.2rem; font-weight: 700;">Онлайн новости</h3>
-                        <img src="images/СМИ/sb_by.jpg" alt="Онлайн новости sb.by" class="smi-announcement popup-trigger" data-target="smi-popup-sb">
-                        <a href="https://www.sb.by/articles/prosto-bystro-effektivno.html" target="_blank" class="smi-link-text">Читать в источнике</a>
-                    </div>
-                    <div class="smi-card animate-on-scroll">
-                        <h3 style="color: #384285; font-size: 1.2rem; font-weight: 700;">Оффлайн газеты</h3>
-                        <img src="images/СМИ/aif.jpg" alt="Оффлайн газеты АиФ" class="smi-announcement popup-trigger" data-target="smi-popup-aif">
-                        <button class="smi-link-text popup-trigger" data-target="smi-popup-aif">Читать в источнике</button>
-                    </div>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- Final Sections -->
-        <section class="awards-section" style="padding: 40px 0; background-color: #ffffff; text-align: center;">
-            <div class="container">
-                <div class="animate-on-scroll">
-                    <h2 style="font-size: 1.6rem; color: #384285; line-height: 1.4; margin-bottom: 20px;">
-                        <a href="https://npr.by/top-startapov-belarusi-itogi-2025/" target="_blank" style="color: #ff0000; text-decoration: underline;">1-е место</a> среди образовательных (EdTech) стартапов Беларуси
-                    </h2>
-                    <img src="images/No1.png" alt="1-е место стартапов" style="max-width: 260px; margin: 0 auto;">
-                </div>
-            </div>
-        </section>
-
-        <section class="final-cta" style="padding: 80px 0; background-color: #8c8c8c; color: #ffffff; text-align: center;">
-            <div class="container animate-on-scroll">
-                <h2 style="font-size: 2rem; margin-bottom: 30px;">Начните заниматься эффективнее уже сегодня</h2>
-                
-                <p style="font-size: 1.4rem; margin-bottom: 40px; font-weight: 300;">Хочешь в новый мир АВА?</p>
-                
-                <div class="hero-actions" style="justify-content: center;">
-                    <a href="https://play.google.com/store/apps/details?id=com.SortDemo.com.unity.template.mobile2D&hl=ru" class="btn btn-primary animate-btn" target="_blank" rel="noopener">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="20" height="20" fill="#000000" style="margin-right: 12px;">
-                            <path d="M325.3 234.3c-11 0-20-9-20-20s9-20 20-20 20 9 20 20-9 20-20 20zm-138.6 0c-11 0-20-9-20-20s9-20 20-20 20 9 20 20-9 20-20 20zm69.3-157.1c-15.5 0-30.7 2-45.3 5.4l19.5-33.8c2.1-3.6.8-8.1-2.9-10.2-3.6-2.1-8.1-.8-10.2 2.9l-20.2 35C158.4 96.1 127 124 105.8 159.2h300.4c-21.2-35.3-52.6-63.1-91.1-82.8l-20.2-35c-2.1-3.6-6.6-4.9-10.2-2.9-3.6 2.1-4.9 6.6-2.9 10.2l19.5 33.8c-14.6-3.4-29.8-5.4-45.3-5.4zM512 364.6c0 14.6-11.9 26.5-26.5 26.5H26.5C11.9 391.1 0 379.2 0 364.6V185.3h512v179.3z"/>
-                        </svg>
-                        ХОЧУ НА ANDROID
-                    </a>
-                    <button class="btn btn-secondary popup-trigger animate-btn" data-target="testflight-popup">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" width="20" height="20" fill="#000000" style="margin-right: 12px;">
-                            <path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/>
-                        </svg>
-                        ХОЧУ НА IPHONE
-                    </button>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <div class="container footer-inner">
-            <p>&copy; 2026 Autism SkillForge. Все права защищены.</p>
+  </div>
+  <main id="main">
+    <div class="hero-shell">
+      <section class="hero wrap" id="hero" aria-labelledby="hero-title">
+        <div>
+          <h1 id="hero-title">Обучение детей с особенностями развития <em>и поддержка семей</em></h1>
+          <p class="hero-description">Autism SkillForge помогает детям с аутизмом и другими особенностями развития осваивать навыки в своём темпе. Ребёнок может выполнять задания сам, а взрослые — подобрать уровень и помочь начать.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#try">Попробовать задание <span aria-hidden="true">↘</span></a>
+            <a class="button outline" href="#download">Скачать приложение</a>
+          </div>
         </div>
-    </footer>
-
-    <!-- Popup form -->
-    <div class="popup-overlay" id="testflight-popup">
-        <div class="popup-modal">
-            <button class="popup-close" aria-label="Закрыть модальное окно">&times;</button>
-            <div class="popup-content">
-                <h2>Запишитесь на тест версии для iPhone</h2>
-                <form id="lead-form" class="lead-form">
-                    <div class="form-group" style="display:none;">
-                        <!-- Honeypot field for bot protection -->
-                        <input type="text" name="botcheck" id="botcheck">
-                    </div>
-                    <div class="form-group">
-                        <label for="contact">Ваш Email</label>
-                        <input type="email" id="contact" name="contact" required placeholder="email@example.com">
-                    </div>
-                    <button type="submit" class="btn btn-primary btn-submit animate-btn">ОТПРАВИТЬ ЗАЯВКУ</button>
-                    <div class="form-messages" id="form-messages"></div>
-                </form>
-            </div>
+        <div class="hero-visual">
+          <div class="hero-screen"><img src="media/reading.webp" width="960" height="540" alt="Задание Autism SkillForge на понимание прочитанного: выбрать синий мяч из трёх картинок" fetchpriority="high"></div>
+          <img class="hero-mascot" src="media/mascot.webp" width="530" height="530" alt="">
         </div>
+      </section>
     </div>
 
-    <!-- Media Popups -->
-    <div class="popup-overlay" id="smi-popup-alfa">
-        <div class="popup-modal smi-popup-modal">
-            <button class="popup-close" aria-label="Закрыть">&times;</button>
-            <div class="popup-content" style="text-align: center;">
-                <img src="images/СМИ/alfa_full.png" alt="Статья AlfaBank">
-            </div>
-        </div>
+  <section class="wrap try" id="try" aria-labelledby="try-title">
+    <div class="section-head">
+      <h2 id="try-title">Попробуйте задание</h2>
+      <p>Выберите раздел. В каждом — четыре короткие пробы с оригинальными карточками.</p>
     </div>
-
-    <div class="popup-overlay" id="smi-popup-sb">
-        <div class="popup-modal smi-popup-modal">
-            <button class="popup-close" aria-label="Закрыть">&times;</button>
-            <div class="popup-content" style="text-align: center;">
-                <img src="images/СМИ/sb_by_full.png" alt="Статья Онлайн новости">
-            </div>
+    <div class="exercise" data-exercise hidden>
+      <nav class="exercise-picker" aria-label="Выбрать пробное задание">
+        <button type="button" data-game="reading">Понимание прочитанного</button>
+        <button type="button" data-game="yes-no">Да / Нет</button>
+        <button type="button" data-game="sorting">Сортировка</button>
+      </nav>
+      <div class="exercise-body" data-body>
+        <div class="exercise-top">
+          <p class="instruction">Прочитай и выбери картинку</p>
+          <p class="step" data-step></p>
         </div>
-    </div>
-
-    <div class="popup-overlay" id="smi-popup-aif">
-        <div class="popup-modal smi-popup-modal">
-            <button class="popup-close" aria-label="Закрыть">&times;</button>
-            <div class="popup-content" style="text-align: center;">
-                <img src="images/СМИ/aif_full.png" alt="Статья АиФ" class="smi-desktop-full">
-                <div class="smi-mobile-cols">
-                    <img src="images/СМИ/aif_1.jpg" alt="Статья АиФ 1">
-                    <img src="images/СМИ/aif_2.jpg" alt="Статья АиФ 2">
-                    <img src="images/СМИ/aif_3.jpg" alt="Статья АиФ 3">
-                    <img src="images/СМИ/aif_4.jpg" alt="Статья АиФ 4">
-                </div>
-            </div>
+        <div class="game-screen">
+          <div class="game-header">
+            <button class="game-icon listen" type="button" data-listen aria-label="Послушать задание"><img src="media/game-speaker.webp" width="32" height="32" alt=""></button>
+            <progress data-progress max="4" value="0" aria-label="Выполнено заданий"></progress>
+            <button class="game-icon game-back" type="button" data-back aria-label="К выбору раздела"><img src="media/game-back.webp" width="32" height="32" alt=""></button>
+          </div>
+          <h3 class="prompt" data-prompt tabindex="-1"></h3>
+          <div class="answers" data-answers aria-label="Варианты ответа"></div>
+          <div class="sorting-tray" data-tray hidden></div>
         </div>
+        <div class="exercise-feedback">
+          <p role="status" data-feedback></p>
+        </div>
+      </div>
+      <div class="exercise-finish" data-finish hidden>
+        <h3 data-finish-title tabindex="-1">Все 12 заданий выполнены!</h3>
+        <div class="hero-actions">
+          <a class="button primary" href="#download">Скачать приложение <span aria-hidden="true">↗</span></a>
+          <a class="button outline" href="#advent">Другие задания</a>
+          <button class="reset" type="button" data-reset>Пройти заново</button>
+        </div>
+      </div>
     </div>
+    <noscript><p>Включите JavaScript, чтобы попробовать задание в браузере.</p></noscript>
+  </section>
 
-    <!-- JS -->
-    <script src="script.js"></script>
+  <section class="advent" id="advent" aria-labelledby="advent-title">
+    <picture class="advent-art">
+      <source media="(max-width: 700px)" srcset="media/advent-banner-mobile.webp">
+      <img src="media/advent-banner-wide.webp" width="2080" height="693" loading="lazy" alt="">
+    </picture>
+    <div class="advent-copy wrap">
+      <h2 id="advent-title">Новогодний <em>адвент</em></h2>
+      <p>31 зимнее задание на внимание, чтение, логику и счёт. Открывайте новые окошки в декабре.</p>
+      <a class="winter-button winter-cta" data-advent-entry href="https://skillforge-advent.autismskillforge.workers.dev/ru/site"><img src="media/winter-tree.svg" width="24" height="25" alt="">Открыть календарь <span aria-hidden="true">↗</span></a>
+    </div>
+  </section>
+
+  <section class="overview wrap" id="video" aria-labelledby="overview-title">
+    <div>
+      <h2 id="overview-title">Что внутри Autism SkillForge</h2>
+      <p>Наш маскот Тим познакомит вас с проектом, покажет пять разделов приложения и примеры заданий.</p>
+      <span class="video-meta">1 минута 35 секунд</span>
+    </div>
+    <div class="overview-media">
+      <button class="video-start" type="button" aria-label="Смотреть обзор Autism SkillForge" hidden>
+        <img src="media/overview.webp" width="960" height="540" loading="lazy" alt="">
+        <span aria-hidden="true">▶</span>
+      </button>
+      <video controls playsinline preload="none" poster="media/overview.webp" aria-label="Обзор Autism SkillForge">
+        <source src="media/overview.mp4" type="video/mp4">
+        <a href="media/overview.mp4">Открыть обзор приложения</a>
+      </video>
+    </div>
+  </section>
+
+  <section class="reviews" id="reviews" aria-labelledby="reviews-title" data-carousel>
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="reviews-title">Семьи и специалисты об Autism SkillForge</h2>
+        <div class="carousel-controls" data-carousel-controls hidden>
+          <button type="button" data-carousel-prev aria-label="Предыдущие отзывы" aria-controls="review-strip">←</button>
+          <button type="button" data-carousel-next aria-label="Следующие отзывы" aria-controls="review-strip">→</button>
+        </div>
+      </div>
+      <div class="review-grid carousel-strip" id="review-strip" data-carousel-strip tabindex="0" role="region" aria-labelledby="reviews-title">
+        <article class="review">
+          <img src="media/review-aleksa.webp" width="360" height="464" loading="lazy" alt="Ребёнок с телефоном в видеоотзыве">
+          <div><blockquote>«Моему ребёнку очень зашло».</blockquote><p>@aleksa_sel</p></div>
+        </article>
+        <article class="review">
+          <img src="media/parent-review-3.webp" width="439" height="780" loading="lazy" alt="">
+          <div><blockquote>«Оно настолько простое, что сын может заниматься в одиночку, просто нажимая „да“ или „нет“».</blockquote><p>Мама ребёнка с аутизмом</p></div>
+        </article>
+        <article class="review">
+          <img src="media/parent-review-4.webp" width="439" height="780" loading="lazy" alt="">
+          <div><blockquote>«Всё необходимое для занятия находится в одном месте».</blockquote><p>Мама ребёнка с аутизмом</p></div>
+        </article>
+        <article class="review">
+          <img src="media/elena.webp" width="360" height="360" loading="lazy" alt="">
+          <div><blockquote>«У нас занятия с этой игрой — это как поощрение на уроке».</blockquote><p>Елена Ладутько, АВА-специалист</p></div>
+        </article>
+        <article class="review">
+          <img src="media/valentina.webp" width="440" height="540" loading="lazy" alt="">
+          <div><blockquote>«Дети с аутизмом очень нуждаются в большом количестве упражнений, в большом количестве материалов на визуальное восприятие».</blockquote><p>Валентина Антонович, поведенческий аналитик</p></div>
+        </article>
+        <article class="review">
+          <img src="media/review-ryzhiki.webp" width="360" height="396" loading="lazy" alt="Юлия Рыжова в видеоотзыве">
+          <div><blockquote>«Теперь меньше мультиков, больше занятий».</blockquote><p>Юлия Рыжова · @ryzhiki_chizhiki</p></div>
+        </article>
+        <article class="review">
+          <img src="media/review-parent-home.webp" width="439" height="780" loading="lazy" alt="">
+          <div><blockquote>«Это очень удобно, что можно заниматься дома».</blockquote><p>Мама ребёнка с аутизмом</p></div>
+        </article>
+        <article class="review">
+          <img src="media/parent-review-twins.webp" width="360" height="640" loading="lazy" alt="Кадр из отзыва семьи Полины и Олега">
+          <div><blockquote>«Полине всё понравилось, Олегу подошло только несколько заданий. Приложение на русском языке, яркие картинки, крупный шрифт».</blockquote><p>@twinslife_polinaoleg</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="skills wrap" id="skills" aria-labelledby="case" data-carousel>
+    <div class="section-head">
+      <h2 id="case">Пять разделов приложения</h2>
+      <p>Можно начать с простого упражнения и двигаться дальше по мере освоения.</p>
+      <div class="carousel-controls" data-carousel-controls hidden>
+        <button type="button" data-carousel-prev aria-label="Предыдущие разделы" aria-controls="skill-strip">←</button>
+        <button type="button" data-carousel-next aria-label="Следующие разделы" aria-controls="skill-strip">→</button>
+      </div>
+    </div>
+    <ul class="skill-grid carousel-strip" id="skill-strip" data-carousel-strip aria-labelledby="case">
+      <li class="skill sorting"><img src="media/01_sorting.webp" width="340" height="340" loading="lazy" alt=""><h3>Сортировка</h3><p>Группировать картинки по цвету, форме и другим признакам.</p></li>
+      <li class="skill speaking"><img src="media/02_speaking.webp" width="340" height="340" loading="lazy" alt=""><h3>Говорение</h3><p>Повторять звуки и слова, называть предметы.</p></li>
+      <li class="skill understanding"><img src="media/03_understanding.webp" width="340" height="340" loading="lazy" alt=""><h3>Понимание прочитанного</h3><p>Подбирать картинки к словам и фразам.</p></li>
+      <li class="skill vocabulary"><img src="media/04_vocabulary.webp" width="340" height="340" loading="lazy" alt=""><h3>Лексика</h3><p>Знакомиться со словами через картинки и короткие видео.</p></li>
+      <li class="skill yes-no"><img src="media/05_yes_no.webp" width="340" height="340" loading="lazy" alt=""><h3>Да и нет</h3><p>Понимать вопросы и выбирать ответ.</p></li>
+    </ul>
+  </section>
+
+  <section class="academy wrap" id="academy" aria-labelledby="academy-title">
+    <div>
+      <h2 id="academy-title">Академия для взрослых</h2>
+      <p>Уроки, видео, чек-листы и тесты по основам АВА и работе с тренажёрами. Для родителей и специалистов, которые хотят разобраться в заданиях и помочь ребёнку начать.</p>
+      <a class="button primary" href="https://autism-skill-forge-academy.vercel.app/">Перейти в Академию <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="first-step">
+      <h3>Как выбрать первое задание</h3>
+      <ol>
+        <li>Начните со знакомой темы: любимые предметы, животные или цвета.</li>
+        <li>Покажите один пример и дайте ребёнку попробовать самому.</li>
+        <li>Если сложно, вернитесь к простому варианту и помогите при необходимости.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="about wrap" id="about" aria-labelledby="about-title">
+    <figure class="founder-photo"><img src="media/founder-inna.webp" width="640" height="720" loading="lazy" alt="Инна Белоусова"><figcaption>Инна Белоусова · основательница проекта</figcaption></figure>
+    <div>
+      <h2 id="about-title">Как появился Autism SkillForge</h2>
+      <p><strong>Инна Белоусова — практикующий поведенческий аналитик и мама ребёнка с аутизмом.</strong> Когда Инна подбирала задания для своего сына, ей не хватало интерактивных материалов на русском языке. Больше десяти лет работы с детьми и опыт собственной семьи легли в основу Autism SkillForge.</p>
+      <p>Сегодня команда делает задания для самостоятельной практики ребёнка и материалы, которые помогают родителям и специалистам подобрать подходящий уровень.</p>
+      <a class="button outline" href="media/press-aif.webp">История создания в «Аргументах и фактах» <span aria-hidden="true">↗</span></a>
+    </div>
+  </section>
+
+  <section class="media-section wrap" id="media" aria-labelledby="smi" data-carousel>
+    <div class="section-head">
+      <h2 id="smi">СМИ о нас</h2>
+      <div class="carousel-controls" data-carousel-controls hidden>
+        <button type="button" data-carousel-prev aria-label="Предыдущие публикации" aria-controls="press-strip">←</button>
+        <button type="button" data-carousel-next aria-label="Следующие публикации" aria-controls="press-strip">→</button>
+      </div>
+    </div>
+    <div class="press-grid carousel-strip" id="press-strip" data-carousel-strip role="region" aria-labelledby="smi" tabindex="0">
+      <article class="press-item">
+        <div class="press-preview press-editorial"><strong>Из публикации Mercora</strong><blockquote>«Её проект Autism SkillForge представляет собой интерактивный тренажёр для обучения детей с аутизмом».</blockquote></div>
+        <p>Mercora · <time datetime="2026-11-19">19 ноября 2026</time></p>
+        <h3>Инна Белоусова на финале «Стартап-марафона»</h3>
+        <div class="press-links"><a href="https://mercora.ru/news/final-startap-marafona-v-minske-21-2026-11-19">Читать <span aria-hidden="true">↗</span></a></div>
+      </article>
+      <article class="press-item">
+        <img class="press-preview" src="media/press-omni-preview.webp" width="460" height="224" loading="lazy" alt="Фото с выставки AI ATOM Global Expo">
+        <p>OmniNews · <time datetime="2026-10">октябрь 2026</time></p>
+        <h3>Autism SkillForge на AI ATOM Global Expo</h3>
+        <div class="press-links"><a href="https://omninews.by/suzhet/tysyachi-gostei-delegaciya-iz-ssha-i-bespilotnyi-drift-kak-proshel-ai-atom-global-expo-2026-6e641e">Читать <span aria-hidden="true">↗</span></a></div>
+      </article>
+      <article class="press-item">
+        <div class="press-preview press-editorial press-tikun"><strong>Из публикации Israelian.ru</strong><blockquote>«Лучшим проектом сезона стало приложение Autism SkillForge для обучения и развития детей с расстройствами аутистического спектра».</blockquote></div>
+        <p>Israelian.ru · <time datetime="2026-07-03">3 июля 2026</time></p>
+        <h3>Autism SkillForge — лучший проект второго сезона «ТикунЛаб»</h3>
+        <div class="press-links"><a href="https://israelian.ru/2026/07/03/nejroseti-dlya-dobryh-del-rek-podvel-itogi-vtorogo-sezona-tikunlab/">Читать <span aria-hidden="true">↗</span></a></div>
+      </article>
+      <article class="press-item">
+        <img class="press-preview" src="media/press-alfa-preview.webp" width="460" height="224" loading="lazy" alt="Фрагмент публикации Альфа Банка">
+        <p>Альфа Банк · <time datetime="2025-03-06">6 марта 2025</time></p>
+        <h3>Как в Инкубаторе инноваций создавали тренажёр для детей с аутизмом</h3>
+        <div class="press-links"><a href="https://www.alfabank.by/about/articles/bud-smelee/v-inkubatore-innovatsiy-razrabatyvayut-interaktivnyy-samouchitel-dlya-detey-s-autizmom/">Статья <span aria-hidden="true">↗</span></a><a href="media/press-alfa.webp">Архивная копия</a></div>
+      </article>
+      <article class="press-item">
+        <img class="press-preview" src="media/press-aif-preview.webp" width="460" height="224" loading="lazy" alt="Фрагмент полосы газеты «Аргументы и факты»">
+        <p>«Аргументы и факты» · № 9, <time datetime="2025-03">март 2025</time></p>
+        <h3>«Даник, идём читать!»</h3>
+        <div class="press-links"><a href="media/press-aif.webp">Открыть газетную страницу <span aria-hidden="true">↗</span></a></div>
+      </article>
+      <article class="press-item">
+        <img class="press-preview" src="media/press-sb-preview.webp" width="460" height="224" loading="lazy" alt="Фрагмент публикации на SB.BY">
+        <p>«Рэспублiка» / SB.BY · <time datetime="2025-01">январь 2025</time></p>
+        <h3>Какие интересные стартапы запустили в Беларуси</h3>
+        <div class="press-links"><a href="https://www.sb.by/articles/prosto-bystro-effektivno.html">Статья <span aria-hidden="true">↗</span></a><a href="media/press-sb.webp">Архивная копия</a></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="download wrap" id="download" aria-labelledby="download-title">
+    <h2 id="download-title">Скачать Autism SkillForge</h2>
+    <div class="stores">
+      <div class="store-row">
+        <div>
+          <h3 id="ios-version">iPhone и iPad</h3>
+          <p>Autism SkillForge · пять разделов</p>
+        </div>
+        <div class="store-actions store-actions-single" role="group" aria-labelledby="ios-version">
+          <a class="store-link" href="https://apps.apple.com/by/app/autism-skillforge/id6759347576"><img src="media/store-apple.svg" width="26" height="28" alt=""><span>App Store</span><span class="store-arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="store-row">
+        <div>
+          <h3 id="android-full">Полная версия сортировки</h3>
+          <p>Android · ASF Sort</p>
+        </div>
+        <div class="store-actions" role="group" aria-labelledby="android-full">
+          <a class="store-link" href="https://play.google.com/store/apps/details?id=com.ASF.Sort"><img src="media/store-play.svg" width="24" height="27" alt=""><span>Google Play</span><span class="store-arrow" aria-hidden="true">↗</span></a>
+          <a class="store-link" href="https://appgallery.huawei.com/app/C114240633"><img src="media/store-appgallery.webp" width="27" height="27" alt=""><span>AppGallery</span><span class="store-arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="store-row">
+        <div>
+          <h3 id="android-demo">Бесплатная демоверсия</h3>
+          <p>Android · Sort-Demo</p>
+        </div>
+        <div class="store-actions" role="group" aria-labelledby="android-demo">
+          <a class="store-link store-secondary" href="https://play.google.com/store/apps/details?id=com.SortDemo.com.unity.template.mobile2D"><img src="media/store-play.svg" width="24" height="27" alt=""><span>Google Play</span><span class="store-arrow" aria-hidden="true">↗</span></a>
+          <a class="store-link store-secondary" href="https://www.rustore.ru/catalog/app/com.SortDemo.com.unity.template.mobile2D"><img src="media/store-rustore.svg" width="27" height="27" alt=""><span>RuStore</span><span class="store-arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <footer class="footer wrap">
+    <a class="brand" href="#hero">
+      <img class="brand-logo" src="media/logo.webp" width="52" height="52" alt="">
+      <span>Autism SkillForge</span>
+    </a>
+    <nav aria-label="Контакты и документы">
+      <a href="mailto:autismskillforge@gmail.com">Связаться с нами</a>
+      <a href="https://www.instagram.com/autismskillforge/">Подробнее о проекте в соцсетях</a>
+      <a href="https://docs.google.com/document/d/146TXghCxs5GRBxqIkvfJc2QEoeEStlvQme99ZkCJ2aM/edit?usp=drivesdk">Политика конфиденциальности</a>
+      <a class="winter-button" href="#advent"><img src="media/winter-tree.svg" width="24" height="25" alt="">Адвент</a>
+    </nav>
+  </footer>
+  <script src="site.js" defer></script>
 </body>
 </html>
