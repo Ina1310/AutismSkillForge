@@ -45,8 +45,15 @@ audio.preload = 'none';
 let mode = 'reading';
 let solved = false;
 let pendingAdvance;
+let demoStarted = false;
 const completed = Object.fromEntries(modeOrder.map(id => [id, 0]));
 const finishedModes = new Set();
+
+function startDemo() {
+  if (demoStarted) return;
+  demoStarted = true;
+  window.trackLandingEvent?.('demo_start', { demo_section: mode });
+}
 
 function image(file, alt = '') {
   const img = document.createElement('img');
@@ -67,6 +74,7 @@ function button(label, file, className) {
 
 function answer(option, correct) {
   if (solved) return false;
+  startDemo();
   answers.querySelectorAll('[data-result]').forEach(choice => choice.removeAttribute('data-result'));
   if (!correct) {
     option.dataset.result = 'retry';
@@ -77,7 +85,11 @@ function answer(option, correct) {
   feedback.textContent = 'Верно!';
   solved = true;
   completed[mode] += 1;
-  if (completed[mode] === modes[mode].rounds.length) finishedModes.add(mode);
+  if (completed[mode] === modes[mode].rounds.length && !finishedModes.has(mode)) {
+    finishedModes.add(mode);
+    window.trackLandingEvent?.('demo_section_complete', { demo_section: mode });
+    if (finishedModes.size === modeOrder.length) window.trackLandingEvent?.('demo_complete');
+  }
   progress.value = completed[mode];
   answers.querySelectorAll('button').forEach(choice => { choice.disabled = true; });
   pendingAdvance = window.setTimeout(advance, 700);
@@ -246,12 +258,14 @@ exercise.querySelector('[data-back]').addEventListener('click', () => {
   if (solved) advance();
 });
 listen.addEventListener('click', () => {
+  startDemo();
   audio.currentTime = 0;
   audio.play().catch(() => { feedback.textContent = 'Не удалось воспроизвести звук.'; });
 });
 exercise.querySelector('[data-reset]').addEventListener('click', () => {
   modeOrder.forEach(id => { completed[id] = 0; });
   finishedModes.clear();
+  demoStarted = false;
   selectMode(modeOrder[0]);
 });
 exercise.hidden = false;
@@ -259,6 +273,7 @@ selectMode('reading', false);
 
 const videoStart = document.querySelector('.video-start');
 const video = document.querySelector('.overview video');
+video.addEventListener('playing', () => window.trackLandingEvent?.('tim_video_start'), { once: true });
 video.hidden = true;
 videoStart.hidden = false;
 videoStart.addEventListener('click', () => {
@@ -267,6 +282,24 @@ videoStart.addEventListener('click', () => {
   video.focus({ preventScroll: true });
   video.play().catch(() => {});
 });
+
+function trackOutbound(event) {
+  if (event.type === 'auxclick' && event.button !== 1) return;
+  const link = event.target.closest('[data-store], [data-advent-entry], [data-academy-entry]');
+  if (!link) return;
+  if (link.hasAttribute('data-store')) {
+    window.trackLandingEvent?.('store_click', {
+      store_name: link.dataset.store,
+      app_edition: link.dataset.edition,
+      click_context: finish.hidden ? 'download_section' : 'after_demo'
+    });
+  } else {
+    window.trackLandingEvent?.(link.hasAttribute('data-advent-entry') ? 'advent_click' : 'academy_click');
+  }
+}
+
+document.addEventListener('click', trackOutbound);
+document.addEventListener('auxclick', trackOutbound);
 
 const menuToggle = document.querySelector('.menu-toggle');
 const header = menuToggle.closest('.header');
