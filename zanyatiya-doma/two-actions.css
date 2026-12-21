@@ -1,0 +1,24 @@
+.scene-tools,.scene-foot{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:6px 0}
+.scene-tools button,.scene-foot button{min-height:44px;border:1px solid #a8cbc1;border-radius:10px;background:#fff;color:#184742;font:750 15px system-ui;padding:6px 12px;cursor:pointer}
+#sc-count{font-size:.87rem;color:#405c61;margin-left:auto}#sc-prompt{margin:4px 0 8px;font-weight:750}
+.scene-board{display:grid;grid-template-columns:minmax(0,1fr) minmax(190px,2.2fr) minmax(0,1fr);gap:10px;max-width:780px;margin:auto}
+.scene-lane h3{font:800 .82rem system-ui;color:#43596a;margin:0 0 5px}
+.scene-lane>div{display:grid;gap:6px}.scene-lane.actors{grid-column:1;grid-row:1}.scene-lane.objects{grid-column:3;grid-row:1}
+.scene-tile{position:relative;touch-action:none;display:grid;place-items:center;min-width:0;width:100%;height:clamp(62px,12vh,94px);border:1px solid #ccddd8;border-radius:13px;background:#fff;cursor:grab;overflow:hidden}
+.scene-tile img{pointer-events:none;width:100%;height:100%;position:absolute;inset:0;object-fit:contain;padding:4px}
+.scene-tile.selected{background:#d7f0e7;border:2px solid #398775}.scene-tile.bad{outline:2px solid #b53e4c;outline-offset:-2px}
+.scene-tile.matched{opacity:.32;cursor:default}.scene-tile:focus-visible{outline:3px solid #176960;outline-offset:2px}
+.scene-ghost{position:fixed;width:98px;height:82px;pointer-events:none;z-index:9;object-fit:contain;transform:translate(-50%,-56%);filter:drop-shadow(0 4px 4px #161e3733)}
+.scene-results{grid-column:2;grid-row:1;display:grid;gap:7px;grid-template-rows:1fr 1fr;padding-top:19px}
+.scene-result{position:relative;min-height:102px;overflow:hidden;isolation:isolate;display:grid;place-items:center;border:1px solid #cdd9e3;border-radius:14px;background:linear-gradient(#f6f2fa 0 72%,#efe1cd 72%);font:750 14px/1.2 system-ui;color:#495c70}
+.scene-result.empty{border-style:dashed;background:#f5faf8}.scene-result.complete{background:#efe2cf;position:relative}.scene-result.complete img{position:absolute!important;inset:0}.scene-result.complete img{display:block;position:static;width:100%;height:100%;min-height:0;object-fit:contain;object-position:center;pointer-events:none;animation:scene-show .17s ease-out}
+@keyframes scene-show{from{opacity:.3}to{opacity:1}}
+.scene-foot{justify-content:space-between;min-height:44px;margin-bottom:0}.scene-foot p{margin:0;line-height:1.25;font-size:.92rem}.scene-foot button{background:#d7ede7;margin-left:auto}
+.scene-preview{display:grid;grid-template-columns:repeat(4,1fr);align-items:center;aspect-ratio:5/3;background:#f3edf8;padding:8px 12px}.catalog-card .scene-preview img{width:100%;height:100%;aspect-ratio:auto;background:transparent;object-fit:contain}
+@media(max-width:565px){.scene-board{grid-template-columns:1fr 1fr;gap:6px 12px}.scene-lane.actors{grid-column:1}.scene-lane.objects{grid-column:2}.scene-lane>div{gap:4px;grid-template-columns:repeat(3,minmax(0,1fr))}.scene-tile{height:61px}.scene-results{grid-column:1/-1;grid-row:2;grid-template-columns:1fr 1fr;grid-template-rows:1fr;padding-top:0}.scene-result{min-height:105px}.scene-preview{aspect-ratio:2.15}}
+@media(prefers-reduced-motion:reduce){.scene-result *{animation:none!important}}
+/* Finished illustrations are full square frames, not layered sprites. */
+.scene-results{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto;align-content:center;padding-top:19px}
+.scene-result{aspect-ratio:1;min-height:0;text-align:center}
+.scene-result.complete img{object-fit:cover}
+@media(max-width:565px){.scene-results{padding-top:0}}

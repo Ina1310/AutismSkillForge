@@ -1,0 +1,24 @@
+.yn-preview{position:relative;border-radius:18px;overflow:hidden;text-align:center;display:grid;place-items:center;background:#fcf7ed;min-height:140px}
+.yn-preview img{grid-area:1/1;width:100%;height:auto;display:block;opacity:.72;min-height:140px;object-fit:cover}
+.yn-preview button{grid-area:1/1;z-index:1;align-self:center;background:#126863;color:white;border:0;box-shadow:0 4px 18px #23484e40}
+html.yn-playing{overflow:hidden;overscroll-behavior:none}
+.yn-dialog{box-sizing:border-box;position:fixed;inset:0;margin:auto;width:min(860px,calc(100vw - 20px));max-width:none;height:min(680px,calc(100vh - 20px));height:min(680px,calc(100dvh - 20px));max-height:none;padding:0;border:0;border-radius:20px;overflow:hidden;background:#eff9f7;color:#18233e;box-shadow:0 15px 65px #111d4455}
+.yn-dialog::backdrop{background:#10172bb3}
+.yn-panel{box-sizing:border-box;height:100%;padding:clamp(8px,2vh,16px) clamp(10px,3vw,28px);display:grid;grid-template:'top' auto 'stage' minmax(0,1fr) 'controls' auto/minmax(0,1fr);gap:clamp(5px,1.4vh,12px)}
+.yn-top{grid-area:top;display:grid;grid-template-columns:54px minmax(0,1fr) 44px;align-items:center;gap:5px;text-align:center}.yn-top h3,.yn-top p,.yn-top form{margin:0}.yn-top h3{font-size:clamp(1.2rem,4vw,1.65rem);line-height:1.1}.yn-top p{font-size:.82rem;color:#344c59}
+.yn-close{font:600 1.5rem/1 system-ui;background:#e1eeec;border:0;color:#24374d;width:44px;height:44px;border-radius:50%;cursor:pointer}
+.yn-stage{grid-area:stage;container-type:size;display:grid;place-items:center;min-height:0;min-width:0;overflow:hidden}
+.yn-pair{--tile:min(98cqh,calc(100cqw - 28px),380px);--gap:clamp(12px,4cqw,26px);display:flex;align-items:center;justify-content:center;gap:var(--gap);transition:gap .32s ease;width:100%;height:100%;min-height:0}
+.yn-stage.join .yn-pair{gap:0}
+.yn-part{width:calc(var(--tile)/2);height:var(--tile);flex:0 0 auto;overflow:hidden;position:relative;background:#fcf7ed;transition:opacity .22s,transform .25s;box-shadow:0 3px 9px #17334213}.yn-part.left{border-radius:12px 0 0 12px}.yn-part.right{border-radius:0 12px 12px 0}
+.yn-stage.reject .right{opacity:0;transform:translateX(16px)}.yn-stage.join .yn-part{box-shadow:none}
+.yn-part img{position:absolute;width:200%;height:100%;object-fit:fill;max-width:none;top:0}.yn-part.left img{left:0}.yn-part.right img{right:0}
+.yn-intro{padding:.4em;text-align:center;font-size:clamp(1.1rem,4vw,1.55rem);line-height:1.3}
+.yn-controls{grid-area:controls;text-align:center;align-self:center;min-width:0}
+.yn-actions{display:flex;justify-content:center;gap:clamp(7px,2vw,14px)}.yn-actions button{width:min(43%,145px);min-height:50px;border:1px solid transparent;border-radius:13px;color:#fff;font:800 1.14rem/1.2 system-ui;cursor:pointer}
+#yn-yes{background:#167043}#yn-no{background:#b22734}.yn-actions button:disabled{opacity:.7;cursor:default}.yn-dialog button:focus-visible{outline:3px solid #163c7b;outline-offset:2px}
+.yn-state{min-height:calc(48px + 2.4em);display:grid;justify-items:center;align-content:center}.yn-state p{margin:0;min-height:1.3em;line-height:1.18}.yn-state .art-action{margin:.25rem 0 0;min-height:42px;padding:.4rem .7rem}
+.yn-dialog [hidden]{display:none!important}
+@media(max-height:490px) and (min-width:510px){.yn-panel{grid-template:'top top' auto 'stage controls' minmax(0,1fr)/minmax(0,1fr) minmax(175px,32%)}.yn-actions button{min-height:44px}}
+@media(max-width:350px){.yn-top{grid-template-columns:44px minmax(0,1fr) 44px}}
+@media(prefers-reduced-motion:reduce){.yn-pair,.yn-part{transition:none}}

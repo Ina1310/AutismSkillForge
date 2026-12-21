@@ -1,0 +1,87 @@
+.art-game-launch{background:#edf7f5!important;border-color:#cfe5df!important;scroll-margin-top:95px}
+.gm-preview{position:relative;border-radius:18px;overflow:hidden;text-align:center;display:grid;place-items:center;background:#fcf7ed;min-height:140px}
+.gm-preview img{grid-area:1/1;width:100%;height:clamp(140px,25vw,290px);display:block;opacity:.76;object-fit:cover;object-position:center}
+.gm-preview-two-actions img{object-fit:contain;background:#e9e2f5}
+.gm-preview-two-toys img{object-fit:contain;background:#edf7f5}
+.gm-preview button{grid-area:1/1;z-index:1;align-self:center;background:#126863;color:white;border:0;box-shadow:0 4px 18px #23484e50}
+html.gm-playing{overflow:hidden;overscroll-behavior:none}
+.gm-dialog{box-sizing:border-box;position:fixed;inset:0;margin:auto;width:min(920px,calc(100vw - 20px));max-width:none;height:min(740px,calc(100vh - 20px));height:min(740px,calc(100dvh - 20px));max-height:none;padding:0;border:0;border-radius:20px;overflow:hidden;background:#eff9f7;color:#18233e;box-shadow:0 15px 65px #111d4455}
+.gm-dialog::backdrop{background:#10172bb3}
+.gm-frame{box-sizing:border-box;height:100%;padding:clamp(7px,1.8vh,14px) clamp(8px,2.6vw,24px);display:grid;grid-template-rows:auto minmax(0,1fr);gap:clamp(3px,1.1vh,9px);min-height:0}
+.gm-top{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;align-items:center;gap:3px;text-align:center}
+.gm-dialog .gm-top h3{grid-column:2;margin:0;font-size:clamp(1rem,3.6vw,1.6rem);line-height:1.12}
+.gm-top form{grid-column:3;grid-row:1;margin:0}
+.gm-close{font:600 1.5rem/1 system-ui;background:#e1eeec;border:0;color:#24374d;width:44px;height:44px;border-radius:50%;cursor:pointer}
+.gm-fit{display:flex;align-items:center;justify-content:center;min-height:0;min-width:0;overflow:hidden}
+.gm-dialog .gm-body{box-sizing:border-box;width:min(100%,720px);max-width:none;flex:0 0 auto;margin:0!important;padding:4px!important;background:transparent!important;border:0!important;box-shadow:none!important;text-align:center}
+.gm-dialog .gm-body .art-instructions{margin:0 0 .3rem;font-size:.95rem}
+.gm-dialog .gm-body .game{box-shadow:none;margin:0;padding:5px;border:0;background:transparent;max-width:none}
+.gm-dialog .gm-body .game-voice-button{margin:0 0 .25rem}
+.gm-dialog .gm-body .room{margin:.15rem auto .35rem;max-width:630px}.gm-dialog .gm-body .w-board{margin:auto;max-width:620px}
+.gm-dialog .gm-body .choices{gap:.45rem;margin:.45rem 0}
+.gm-dialog .gm-body .demo{gap:.7rem;padding:.7rem}
+.gm-dialog .gm-body .scene-board{margin:.4rem 0}
+.gm-dialog [hidden]{display:none!important}
+.gm-dialog button:focus-visible{outline:3px solid #163c7b;outline-offset:2px}
+.gm-dialog .ghost,.gm-dialog .scene-ghost{pointer-events:none;z-index:3}
+@media(max-height:500px) and (min-width:570px){.gm-water .gm-body,.gm-words .gm-body{width:min(100%,520px)}.gm-phrases .gm-body{width:min(100%,600px)}}
+.gm-preview img{object-fit:contain}
+.gm-preview-words,.gm-preview-phrases{background:#ebe5f5}
+.gm-preview-help,.gm-preview-water{background:#e9f1f0}
+@media(max-height:500px) and (min-width:570px){.gm-water,.gm-words{--game-max:480px}.gm-phrases,.gm-two-actions{--game-max:540px}}
+
+/* The popup has its own height budget. The old inline-game height included the site header. */
+.gm-fit{container-type:size}
+.gm-dialog .gm-body{width:min(100%,860px)}
+.article-main .gm-dialog .gm-body>.art-instructions{margin:0 auto 5px}
+.article-main .gm-dialog .game-voice-button{margin:0 0 8px;min-height:40px;padding:6px 11px}
+.article-main .gm-dialog .sticker-tools{gap:4px 18px;margin:0 auto 8px;width:min(100%,810px)}
+.article-main .gm-words .sticker-heading{text-align:left}
+.article-main .gm-words .sticker-heading .art-instructions{margin:0 0 4px}
+.article-main .gm-words .sticker-heading .game-voice-button{margin:0}
+.article-main .gm-words .sticker-slot .tray{justify-content:center}
+.article-main .gm-words #room{width:min(100%,calc(max(100px, 100cqh - 88px) * 1.5),820px);margin:0 auto;max-width:none}
+.article-main .gm-phrases #choices{display:grid;width:min(100%,calc(max(105px,100cqh - 157px) * 3.1),856px);grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(6px,1.65vw,18px);margin:10px auto 0}
+.article-main .gm-phrases #choices>.choice{width:100%;max-width:none;display:block}
+.article-main .gm-phrases #choices>.choice img{width:100%;aspect-ratio:1.12;object-fit:contain;background:#eee7fa}
+.article-main .gm-phrases .stage{width:min(100%,856px);margin:auto}
+.article-main .gm-water .w-board{width:min(100%,calc(max(120px,100cqh - 107px) * 1.5),820px);max-width:none;margin:4px auto}
+.article-main .gm-help .demo{width:min(100%,920px);margin:auto}
+.article-main .gm-help .demo-stage{width:min(100%,calc(max(130px,100cqh - 110px) * 1.5));margin:auto}
+.article-main .gm-two-toys #cups-board{width:min(100%,850px);margin:auto}
+.article-main .gm-two-actions #sc-board{width:100%;max-width:850px;margin:4px auto}
+.article-main .gm-two-actions #sc-board .scene-tile{height:clamp(47px,calc((100cqh - 143px) / 3),134px)}
+@media(max-width:630px){
+ .article-main .gm-words .sticker-heading{text-align:center}
+ .article-main .gm-words .sticker-tools{grid-template-columns:1fr;justify-items:center}
+ .article-main .gm-words .sticker-slot{min-height:47px;justify-items:center}
+ .article-main .gm-words #room{width:min(100%,calc(max(110px,100cqh - 149px) * 1.5),820px)}
+ .article-main .gm-phrases #choices{margin:8px auto 0}
+ .article-main .gm-help .demo{grid-template-columns:1fr}
+ .article-main .gm-help .demo-stage{grid-row:1;width:min(100%,calc(max(120px,100cqh - 220px) * 1.5))}
+ .article-main .gm-two-actions #sc-board .scene-tile{height:clamp(48px,calc((100cqh - 235px) / 3),96px)}
+}
+@media(max-height:500px) and (min-width:570px){
+ .gm-water,.gm-words,.gm-phrases,.gm-two-actions{--game-max:860}
+ .article-main .gm-words #room{width:min(100%,calc(max(100px,100cqh - 74px) * 1.5))}
+ .article-main .gm-phrases #choices{width:min(100%,calc(max(105px,100cqh - 139px) * 3.1),856px)}
+}
+.article-main .gm-dialog .gm-top{width:100%;max-width:none;margin:0;padding:0;border:0;min-height:0;background:none;box-shadow:none}
+.article-main .gm-dialog .gm-top form{width:auto;max-width:none;padding:0;border:0}
+.article-main .gm-words .sticker-status:empty{min-height:1.2em;margin:4px 0 0}
+@media(max-height:500px) and (min-width:570px){
+ .article-main .gm-words .gm-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(165px,26%);grid-template-rows:auto auto;gap:4px 14px;align-items:center}
+ .article-main .gm-words .sticker-tools{grid-area:1/2;grid-template-columns:minmax(0,1fr);gap:10px;margin:0;text-align:center}
+ .article-main .gm-words .sticker-heading{text-align:center}
+ .article-main .gm-words .sticker-slot{justify-items:center}
+ .article-main .gm-words #room{grid-area:1/1;width:min(100%,calc(max(100px,100cqh - 32px) * 1.5));margin:auto}
+ .article-main .gm-words #status{grid-area:2/1/3/-1;margin:0}
+ .article-main .gm-phrases .gm-body>.art-instructions{display:inline;margin-right:.45em}
+ .article-main .gm-phrases #play{display:grid;grid-template-columns:minmax(130px,23%) minmax(0,1fr);align-items:center;gap:7px 14px}
+ .article-main .gm-phrases #play .stage{grid-area:1/1;width:100%}
+ .article-main .gm-phrases #choices{grid-area:1/2;width:100%;margin:0}
+ .article-main .gm-phrases #play :is(.feedback,.decide){grid-column:1/-1}
+}
+@media (max-width:520px) and (min-height:570px){
+ .gm-words.gm-dialog,.gm-phrases.gm-dialog{height:min(560px,calc(100dvh - 20px))}
+}
