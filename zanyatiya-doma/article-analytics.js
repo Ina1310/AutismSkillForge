@@ -79,7 +79,7 @@
   document.addEventListener('click',e=>{
     const a=e.target.closest('a');
     if(a && a.hostname==='apps.apple.com')emit('home_app_store_click');
-    if(a?.classList.contains('app-more') && a.hostname===host)emit('home_project_click');
+    if(a && a.hostname===host && (a.classList.contains('app-more') || (slug==='catalog' && a.classList.contains('art-action') && a.pathname==='/' && a.hash==='#about')))emit('home_project_click');
     const button=e.target.closest('[data-vote]');
     if(button&&enabled&&!sentVote){
       const useful=button.dataset.vote;
